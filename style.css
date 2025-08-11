@@ -1,0 +1,118 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: sans-serif;
+
+}
+.body{
+    background-color: #E7E9F9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+
+}
+.formValid{
+     padding: 30px;
+     padding-left: 10px;
+     padding-bottom: 10px;
+     background-color: #fff;
+    border-radius: 10px;
+    width: 400px;
+    height: 60%;
+/* background-color: green; */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.form-head{
+    text-align: center;
+    margin-bottom: 20px;
+
+
+}
+.form-head h1 {
+    color: rgba(47, 62, 158, 0.9);
+    margin-bottom: 10px;
+    word-spacing:-10px;
+    letter-spacing: -1px;
+    font-weight: 550;
+}
+.form-head p{
+    color: rgba(128, 128, 128);
+font-size: 14px;
+word-spacing: 2px;
+}
+.form{
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+    flex-direction: column;
+    margin-bottom: 100px;
+    padding: 20px;
+}
+label {
+    display: block;
+    /* margin: 10px 0 5px; */
+    /* margin-left: 20px; */
+    margin-top: 10px ;
+    margin-bottom: 5px;
+    color: rgba(0, 0, 0, 0.8);
+    /* font-weight: bold; */
+   
+}
+input{
+    padding: 10px;
+    width:20vw;
+    border-radius: 5px;
+    border: 1px solid lightblue;
+    /* border-color: gray; */
+    background-color: #E7E9F9;
+    border-color: #4051B5;
+    margin-bottom: 20px;
+   
+}
+button{
+    padding: 10px;
+    width:20vw;
+     border-radius: 7px;
+     margin-top: 40px;
+     background-color: #4051B5;
+     color: white;
+     font-weight: 500;
+     font-size: 16px;
+     cursor: pointer;
+     border: none;
+}
+button:hover{
+    background-color: rgba(64, 82, 181, 0.9);
+}
+.hide{
+    color: red;
+    font-size: 14px;
+    word-spacing: 2px;
+    display: none;
+}
+.hide2{
+    color: red;
+    font-size: 14px;
+    word-spacing: 2px;
+    display: none;
+}
+ footer{
+    height: 4vh;
+    width: 100%;
+  background-color: grey;
+    color: whitesmoke;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM VALIDATOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="body">
+        <div class="formValid">
+            <div class="form-head">
+                <h1>Form Validator</h1>
+                <p>Please enter your credentials to log in.</p>
+        </div>
+            <form class="form">
+                <label for="username">Username</label> 
+
+<input type="text" id="username" name="username" placeholder="e.g. john doe" required>
+<small class="hide"> Please enter more than two characters</small>
+  <!-- Password Field -->
+  <label for="password">Password:</label>
+  <input type="password" id="password" name="password" placeholder="Enter your password" required>
+  <small class="hide2">Password should have atleast 8 letters</small>
+  <button type="submit">Sign In</button>
+
+            </form>
+          </div>
+</div>
+
+
+
+    <script src="script.js"></script>
+    <footer>
+    <p>&copy;2025  Created by Abdul Hadi.</p>
+</footer>
+</body>
+</html>
